@@ -4,7 +4,7 @@ Project 5.2, Text Summarization. Two pre-trained Transformer models, `facebook/b
 
 Author: Marinescu Andrei-Cristian
 
-Notebook: [Colab link]
+Notebook: [[Colab link]](https://colab.research.google.com/drive/15CFQU9ikAlC-hzjRZzt1W9dApm19Im_Y?usp=sharing)
 
 ## Results
 
@@ -76,7 +76,7 @@ The dataset, [abisee/cnn_dailymail](https://huggingface.co/datasets/abisee/cnn_d
 | Maximum input (tokens) | 512 | 512 |
 | Prefix | none | `summarize: ` |
 | fp16 | yes | no |
-| Training time | 29.6 min | 42.1 min |
+| Training time | 65.4 min | 97.3 min |
 
 These times do not include summary generation and evaluation.
 
